@@ -1,0 +1,61 @@
+[
+  {
+    "video_id": "4Vz6L8B73i4",
+    "question": "What are the benefits of sleep?",
+    "reference_answer": "Sleep supports health, improves focus, and contributes to overall performance.",
+    "relevant_context": [
+      "Getting enough high-quality sleep helps you focus better.",
+      "Sleep is a foundational biological need."
+    ]
+  },
+  {
+    "video_id": "4Vz6L8B73i4",
+    "question": "How does attention improve memory?",
+    "reference_answer": "Improving attention allows more information to enter the attentional field, where it can be encoded into memory.",
+    "relevant_context": [
+      "Heightening and sharpening your focus allows more information to enter your attention, which is necessary for it to be encoded into memory."
+    ]
+  },
+  {
+    "video_id": "4Vz6L8B73i4",
+    "question": "What happens when someone does not get enough sleep?",
+    "reference_answer": "Insufficient or poorly timed sleep can be detrimental to health.",
+    "relevant_context": [
+      "Insufficient or poorly timed sleep is detrimental to health."
+    ]
+  },
+  {
+    "video_id": "BgeNDG5jD60",
+    "question": "What daily exercise is recommended to improve speaking skills?",
+    "reference_answer": "Record a three-minute video every day and review the previous day's recording, choosing one thing to improve.",
+    "relevant_context": [
+      "recording a video every single day for that month. And that video's got to be a 3minute video.",
+      "The next day as you review it, pick one thing to improve."
+    ]
+  },
+  {
+    "video_id": "BgeNDG5jD60",
+    "question": "Why should you wait 24 hours before reviewing your first speaking video?",
+    "reference_answer": "Waiting 24 hours helps reduce self-consciousness that may occur when watching the recording immediately.",
+    "relevant_context": [
+      "Once you've got the 5-minute video of yourself, leave it for 24 hours. Because if you watch it straight away, you're going to get really self-conscious."
+    ]
+  },
+  {
+    "video_id": "5H0IvIbBVx8",
+    "question": "How did technicians use a plastic tube to diagnose car problems?",
+    "reference_answer": "They used a plastic tube to listen to noises coming from the engine and identify possible problems.",
+    "relevant_context": [
+      "They were used to put this tube in the air. So let me, you know, like the doctor, what's this happening here?",
+      "They were used to listen the the some noise coming from the engine."
+    ]
+  },
+  {
+    "video_id": "5H0IvIbBVx8",
+    "question": "Why is engine sound important in Maserati cars?",
+    "reference_answer": "Engine sound helps drivers understand how the car is operating, including when it is accelerating or braking.",
+    "relevant_context": [
+      "the sound of Maserati is they say so nice that you can immediately understand if you are going fast, if you are accelerating, if you are braking"
+    ]
+  }
+]
