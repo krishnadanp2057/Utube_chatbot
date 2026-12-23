@@ -15,7 +15,7 @@ PINECONE_API_KEY = env("PINECONE_API_KEY")
 PINECONE_INDEX_NAME = env("PINECONE_INDEX_NAME", "youtube-chatbot")
 PINECONE_CLOUD = env("PINECONE_CLOUD", "aws")
 PINECONE_REGION = env("PINECONE_REGION", "us-east-1")
-
+SUPADATA_API_KEY = env("SUPADATA_API_KEY")
 # Two text models, so that each one's free-plan limit is used.
 ANSWER_MODEL = env("ANSWER_MODEL", "openai/gpt-oss-120b")
 FAST_MODEL = env("FAST_MODEL", "openai/gpt-oss-20b")
@@ -48,5 +48,6 @@ def missing_keys():
         name for name, value in (
             ("GROQ_API_KEY", GROQ_API_KEY),
             ("PINECONE_API_KEY", PINECONE_API_KEY),
+            ("SUPADATA_API_KEY", SUPADATA_API_KEY),
         ) if not value
     ]
